@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0a0e16">
+<!-- #371 Steam 图片 CDN preconnect（Steam/GOG 商店口径：首屏封面 40+ 张全走跨源图床，
+     加速 DNS+TLS 握手；仅 preconnect 无下载，零流量浪费） -->
+<link rel="preconnect" href="https://shared.akamai.steamstatic.com">
+<link rel="preconnect" href="https://cdn.cloudflare.steamstatic.com">
+<title>Game Deals & Free Games | CanIPlay</title>
+<meta name="description" content="Top Steam discounts and free-to-play games, refreshed from live data.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CanIPlay">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:title" content="Game Deals & Free Games | CanIPlay">
+<meta property="og:description" content="Top Steam discounts and free-to-play games, refreshed from live data.">
+<meta property="og:url" content="https://t-bites.github.io/caniplay/deals.html">
+<meta property="og:image" content="https://t-bites.github.io/caniplay/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Game Deals & Free Games | CanIPlay">
+<meta name="twitter:description" content="Top Steam discounts and free-to-play games, refreshed from live data.">
+<meta name="twitter:image" content="https://t-bites.github.io/caniplay/assets/og-image.png">
+<link rel="canonical" href="https://t-bites.github.io/caniplay/deals.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%AE%3C/text%3E%3C/svg%3E">
+<!-- #357 PWA 主屏图标（iOS/Android 主屏口径）：SVG emoji favicon 仅浏览器标签有效，
+     iOS Safari 主屏/Apple Touch 要求 180px PNG，Android 安装横幅要求 manifest+192/512。
+      前缀保证详情页（../）与顶层页同源。 -->
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="assets/manifest.webmanifest">
+<link rel="stylesheet" href="assets/style.css?v=1797714103">
+<!-- #299 FOUC gate：非英文首帧前隐藏静态英文基线 chrome（nav/footer/crumbs），
+     i18n.js 同步应用翻译后释放 i18n-pending。必须内联在 <head>，先于 body 解析执行，
+     否则浏览器会用英文基线完成首帧绘制再切换。 -->
+<script>try{(function(){
+  var l=(location.search.match(/[?&]lang=([^&]+)/)||[])[1]||localStorage.getItem('caniplay_lang')||'';
+  if(l&&l!=='en')document.documentElement.classList.add('i18n-pending');
+  // 兜底：i18n.js 加载失败时 2s 后释放，防 chrome 永久隐藏
+  setTimeout(function(){try{document.documentElement.classList.remove('i18n-pending')}catch(e){}},2000);
+})()}catch(e){}</script>
+</head>
+<body>
+<nav class="nav">
+  <a class="logo" href="index.html">🎮 CanIPlay</a>
+  <span class="nav-tabs">
+    <a href="index.html" class="tab active" data-i18n="nav.home">Can I Play</a>
+    <a href="game-gear.html" class="tab" data-i18n="nav.gear">Game Gear</a>
+    <a href="top-games.html" class="tab" data-i18n="nav.top">Top Games</a>
+    <a href="top-favs.html" class="tab" data-i18n="nav.mytop">My Top</a>
+    <a href="features.html" class="tab" data-i18n="nav.features">Features</a>
+    <a href="game-news.html" class="tab" data-i18n="nav.news">Game News</a>
+    <a href="game-sales.html" class="tab" data-i18n="nav.sales">Game Sales</a>
+    <a href="compare.html" class="tab" data-i18n="nav.compare">Compare</a>
+  </span>
+</nav>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> <span class="crumb-sep">›</span> <span class="crumb-cur" aria-current="page">Deals &amp; Free Games</span></nav>
+<header class="hero small">
+  <h1>Game Deals &amp; Free Games</h1>
+  <p>Top Steam discounts and free-to-play titles, refreshed every crawl.</p>
+</header>
+<section class="content-list">
+  <h2>🔥 Best discounts</h2>
+  <div class="game-grid"><div class="wcard" data-a="214340"><a class="game-card" href="game/deponia.html" data-name="deponia">
+  <div class="thumb"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214340/header.jpg?t=1785262567" alt="Deponia" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  <div class="card-body">
+    <span class="sale-badge sale-big">-100%</span>
+    <h3 class="card-name">Deponia</h3>
+    <p class="card-price"><s>$9.99</s> <b>$9.99</b></p>
+  </div>
+</a><button type="button" class="wl-btn" data-a="214340" aria-pressed="false" title="Add to wishlist" aria-label="Add Deponia to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.5C.5 8 2.2 4.5 5.8 4.5c2.3 0 4 1.4 5 3 .4.7 1 1.1 1.2 1.1s.8-.4 1.2-1.1c1-1.6 2.7-3 5-3C21.8 4.5 23.5 8 22 11.5 19.5 16.1 12 21 12 21Z" fill="currentColor"/></svg></button></div>
+<div class="wcard" data-a="5711280"><a class="game-card" href="game/vampire-party.html" data-name="vampire party">
+  <div class="thumb"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797617979" alt="Vampire Party" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  <div class="card-body">
+    <span class="sale-badge sale-big">-100%</span>
+    <h3 class="card-name">Vampire Party</h3>
+    <p class="card-price"><s>$1.99</s> <b>$1.99</b></p>
+  </div>
+</a><button type="button" class="wl-btn" data-a="5711280" aria-pressed="false" title="Add to wishlist" aria-label="Add Vampire Party to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.5C.5 8 2.2 4.5 5.8 4.5c2.3 0 4 1.4 5 3 .4.7 1 1.1 1.2 1.1s.8-.4 1.2-1.1c1-1.6 2.7-3 5-3C21.8 4.5 23.5 8 22 11.5 19.5 16.1 12 21 12 21Z" fill="currentColor"/></svg></button></div>
+<div class="wcard" data-a="315210"><a class="game-card" href="game/suicide-squad-kill-the-justice-league.html" data-name="suicide squad: kill the justice league">
+  <div class="thumb"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/315210/header.jpg?t=1777940046" alt="Suicide Squad: Kill the Justice League" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  <div class="card-body">
+    <span class="sale-badge sale-big">-95%</span>
+    <h3 class="card-name">Suicide Squad: Kill the Justice League</h3>
+    <p class="card-price"><s>$69.80</s> <b>$3.49</b></p>
+  </div>
+</a><button type="button" class="wl-btn" data-a="315210" aria-pressed="false" title="Add to wishlist" aria-label="Add Suicide Squad: Kill the Justice League to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.5C.5 8 2.2 4.5 5.8 4.5c2.3 0 4 1.4 5 3 .4.7 1 1.1 1.2 1.1s.8-.4 1.2-1.1c1-1.6 2.7-3 5-3C21.8 4.5 23.5 8 22 11.5 19.5 16.1 12 21 12 21Z" fill="currentColor"/></svg></button></div>
+<div class="wcard" data-a="1924170"><a class="game-card" href="game/tt-isle-of-man-ride-on-the-edge-3.html" data-name="tt isle of man: ride on the edge 3">
+  <div class="thumb"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1924170/header.jpg?t=1764149285" alt="TT Isle Of Man: Ride on the Edge 3" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  <div class="card-body">
+    <span class="sale-badge sale-big">-95%</span>
+    <h3 class="card-name">TT Isle Of Man: Ride on the Edge 3</h3>
+    <p class="card-price"><s>$49.80</s> <b>$2.49</b></p>
+  </div>
+</a><button type="button" class="wl-btn" data-a="1924170" aria-pressed="false" title="Add to wishlist" aria-label="Add TT Isle Of Man: Ride on the Edge 3 to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.5C.5 8 2.2 4.5 5.8 4.5c2.3 0 4 1.4 5 3 .4.7 1 1.1 1.2 1.1s.8-.4 1.2-1.1c1-1.6 2.7-3 5-3C21.8 4.5 23.5 8 22 11.5 19.5 16.1 12 21 12 21Z" fill="currentColor"/></svg></button></div>
+<div class="wcard" data-a="1238880"><a class="game-card" href="game/battlefield-hardline.html" data-name="battlefield™ hardline">
+  <div class="thumb"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238880/header.jpg?t=1777391940" alt="Battlefield™ Hardline" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  <div class="card-body">
+    <span class="sale-badge sale-big">-95%</span>
+    <h3 class="card-name">Battlefield™ Hardline</h3>
+    <p class="card-price"><s>$39.80</s> <b>$1.99</b></p>
+  </div>
+</a><button type="button" class="wl-btn" data-a="1238880" aria-pressed="false" title="Add to wishlist" aria-label="Add Battlefield™ Hardline to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.5C.5 8 2.2 4.5 5.8 4.5c2.3 0 4 1.4 5 3 .4.7 1 1.1 1.2 1.1s.8-.4 1.2-1.1c1-1.6 2.7-3 5-3C21.8 4.5 23.5 8 22 11.5 19.5 16.1 12 21 12 21Z" fill="currentColor"/></svg></button></div>
+<div class="wcard" data-a="3032660"><a class="game-card" href="game/sus-virus-amogus.html" data-name="sus virus amogus">
+  <div class="thumb"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3032660/header.jpg?t=1779168290" alt="Sus Virus Amogus" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  <div class="card-body">
+    <span class="sale-badge sale-big">-95%</span>
+    <h3 class="card-name">Sus Virus Amogus</h3>
+    <p class="card-price"><s>$39.80</s> <b>$1.99</b></p>
+  </div>
+</a><button type="button" class="wl-btn" data-a="3032660" aria-pressed="false" title="Add to wishlist" aria-label="Add Sus Virus Amogus to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.5C.5 8 2.2 4.5 5.8 4.5c2.3 0 4 1.4 5 3 .4.7 1 1.1 1.2 1.1s.8-.4 1.2-1.1c1-1.6 2.7-3 5-3C21.8 4.5 23.5 8 22 11.5 19.5 16.1 12 21 12 21Z" fill="currentColor"/></svg></button></div>
+<div class="wcard" data-a="3505890"><a class="game-card" href="game/tech-blast.html" data-name="tech blast">
+  <div class="thumb"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3505890/header.jpg?t=1782383060" alt="Tech Blast" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  <div class="card-body">
+    <span class="sale-badge sale-big">-95%</span>
+    <h3 class="card-name">Tech Blast</h3>
+    <p class="card-price"><s>$39.80</s> <b>$1.99</b></p>
+  </div>
+</a><button type="button" class="wl-btn" data-a="3505890" aria-pressed="false" title="Add to wishlist" aria-label="Add Tech Blast to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.5C.5 8 2.2 4.5 5.8 4.5c2.3 0 4 1.4 5 3 .4.7 1 1.1 1.2 1.1s.8-.4 1.2-1.1c1-1.6 2.7-3 5-3C21.8 4.5 23.5 8 22 11.5 19.5 16.1 12 21 12 21Z" fill="currentColor"/></svg></button></div>
+<div class="wcard" data-a="794260"><a class="game-card" href="game/outward-definitive-edition.html" data-name="outward definitive edition">
+  <div class="thumb"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/794260/header.jpg?t=1787229712" alt="Outward Definitive Edition" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  <div class="card-body">
+    <span class="sale-badge sale-big">-95%</span>
+    <h3 class="card-name">Outward Definitive Edition</h3>
+    <p class="card-price"><s>$39.80</s> <b>$1.99</b></p>
+  </div>
+</a><button type="button" class="wl-btn" data-a="794260" aria-pressed="false" title="Add to wishlist" aria-label="Add Outward Definitive Edition to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.5C.5 8 2.2 4.5 5.8 4.5c2.3 0 4 1.4 5 3 .4.7 1 1.1 1.2 1.1s.8-.4 1.2-1.1c1-1.6 2.7-3 5-3C21.8 4.5 23.5 8 22 11.5 19.5 16.1 12 21 12 21Z" fill="currentColor"/></svg></button></div>
+<div class="wcard" data-a="818320"><a class="game-card" href="game/lego-the-incredibles.html" data-name="lego® the incredibles">
+  <div class="thumb"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/818320/header.jpg?t=1780600400" alt="LEGO® The Incredibles" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  <div class="card-body">
+    <span class="sale-badge sale-big">-95%</span>
+    <h3 class="card-name">LEGO® The Incredibles</h3>
+    <p class="card-price"><s>$39.80</s> <b>$1.99</b></p>
+  </div>
+</a><button type="button" class="wl-btn" data-a="818320" aria-pressed="false" title="Add to wishlist" aria-label="Add LEGO® The Incredibles to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.5C.5 8 2.2 4.5 5.8 4.5c2.3 0 4 1.4 5 3 .4.7 1 1.1 1.2 1.1s.8-.4 1.2-1.1c1-1.6 2.7-3 5-3C21.8 4.5 23.5 8 22 11.5 19.5 16.1 12 21 12 21Z" fill="currentColor"/></svg></button></div>
+<div class="wcard" data-a="1630110"><a class="game-card" href="game/gungrave-g-o-r-e.html" data-name="gungrave g.o.r.e">
+  <div class="thumb"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1630110/header.jpg?t=1728053351" alt="Gungrave G.O.R.E" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  <div class="card-body">
+    <span class="sale-badge sale-big">-95%</span>
+    <h3 class="card-name">Gungrave G.O.R.E</h3>
+    <p class="card-price"><s>$29.80</s> <b>$1.49</b></p>
+  </div>
+</a><button type="button" class="wl-btn" data-a="1630110" aria-pressed="false" title="Add to wishlist" aria-label="Add Gungrave G.O.R.E to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.5C.5 8 2.2 4.5 5.8 4.5c2.3 0 4 1.4 5 3 .4.7 1 1.1 1.2 1.1s.8-.4 1.2-1.1c1-1.6 2.7-3 5-3C21.8 4.5 23.5 8 22 11.5 19.5 16.1 12 21 12 21Z" fill="currentColor"/></svg></button></div>
+<div class="wcard" data-a="1975440"><a class="game-card" href="game/under-the-waves.html" data-name="under the waves">
+  <div class="thumb"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1975440/header.jpg?t=1725963350" alt="Under The Waves" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  <div class="card-body">
+    <span class="sale-badge sale-big">-95%</span>
+    <h3 class="card-name">Under The Waves</h3>
+    <p class="card-price"><s>$29.80</s> <b>$1.49</b></p>
+  </div>
+</a><button type="button" class="wl-btn" data-a="1975440" aria-pressed="false" title="Add to wishlist" aria-label="Add Under The Waves to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.5C.5 8 2.2 4.5 5.8 4.5c2.3 0 4 1.4 5 3 .4.7 1 1.1 1.2 1.1s.8-.4 1.2-1.1c1-1.6 2.7-3 5-3C21.8 4.5 23.5 8 22 11.5 19.5 16.1 12 21 12 21Z" fill="currentColor"/></svg></button></div>
+<div class="wcard" data-a="721180"><a class="game-card" href="game/dustborn.html" data-name="dustborn">
+  <div class="thumb"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/721180/header.jpg?t=1792513427" alt="Dustborn" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  <div class="card-body">
+    <span class="sale-badge sale-big">-95%</span>
+    <h3 class="card-name">Dustborn</h3>
+    <p class="card-price"><s>$29.80</s> <b>$1.49</b></p>
+  </div>
+</a><button type="button" class="wl-btn" data-a="721180" aria-pressed="false" title="Add to wishlist" aria-label="Add Dustborn to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.5C.5 8 2.2 4.5 5.8 4.5c2.3 0 4 1.4 5 3 .4.7 1 1.1 1.2 1.1s.8-.4 1.2-1.1c1-1.6 2.7-3 5-3C21.8 4.5 23.5 8 22 11.5 19.5 16.1 12 21 12 21Z" fill="currentColor"/></svg></button></div></div>
+  <h2>🆓 Free to play</h2>
+  <div class="game-grid"><div class="wcard" data-a="5865590"><a class="game-card" href="game/lacuna-ccg.html" data-name="lacuna ccg">
+  <div class="thumb"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5865590/5020726a26f7c47e0fc8a1960da090dc9891b9d3/header.jpg?t=1797484364" alt="Lacuna CCG" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  <div class="card-body">
+    <span class="sale-badge">FREE</span>
+    <h3 class="card-name">Lacuna CCG</h3>
+    <p class="card-price">Free to play</p>
+  </div>
+</a><button type="button" class="wl-btn" data-a="5865590" aria-pressed="false" title="Add to wishlist" aria-label="Add Lacuna CCG to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.5C.5 8 2.2 4.5 5.8 4.5c2.3 0 4 1.4 5 3 .4.7 1 1.1 1.2 1.1s.8-.4 1.2-1.1c1-1.6 2.7-3 5-3C21.8 4.5 23.5 8 22 11.5 19.5 16.1 12 21 12 21Z" fill="currentColor"/></svg></button></div>
+<div class="wcard" data-a="5854450"><a class="game-card" href="game/flaglaw.html" data-name="flaglaw">
+  <div class="thumb"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5854450/f391c95dfc7a578052718e9f33609877467ef417/header.jpg?t=1797345933" alt="FLAGLAW" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  <div class="card-body">
+    <span class="sale-badge">FREE</span>
+    <h3 class="card-name">FLAGLAW</h3>
+    <p class="card-price">Free to play</p>
+  </div>
+</a><button type="button" class="wl-btn" data-a="5854450" aria-pressed="false" title="Add to wishlist" aria-label="Add FLAGLAW to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.5C.5 8 2.2 4.5 5.8 4.5c2.3 0 4 1.4 5 3 .4.7 1 1.1 1.2 1.1s.8-.4 1.2-1.1c1-1.6 2.7-3 5-3C21.8 4.5 23.5 8 22 11.5 19.5 16.1 12 21 12 21Z" fill="currentColor"/></svg></button></div>
+<div class="wcard" data-a="5844750"><a class="game-card" href="game/oil-age-last-wars.html" data-name="oil age: last wars">
+  <div class="thumb"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5844750/925991fdc9d88dd5e649ac0249da7f64180e6eb9/header.jpg?t=1797528252" alt="Oil Age: Last Wars" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  <div class="card-body">
+    <span class="sale-badge">FREE</span>
+    <h3 class="card-name">Oil Age: Last Wars</h3>
+    <p class="card-price">Free to play</p>
+  </div>
+</a><button type="button" class="wl-btn" data-a="5844750" aria-pressed="false" title="Add to wishlist" aria-label="Add Oil Age: Last Wars to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.5C.5 8 2.2 4.5 5.8 4.5c2.3 0 4 1.4 5 3 .4.7 1 1.1 1.2 1.1s.8-.4 1.2-1.1c1-1.6 2.7-3 5-3C21.8 4.5 23.5 8 22 11.5 19.5 16.1 12 21 12 21Z" fill="currentColor"/></svg></button></div>
+<div class="wcard" data-a="5841890"><a class="game-card" href="game/experiment.html" data-name="experiment">
+  <div class="thumb"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5841890/23faaa125ffe1bf9f2aaa394aaa5a8fd4888bbfa/header.jpg?t=1797557281" alt="EXPERIMENT" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  <div class="card-body">
+    <span class="sale-badge">FREE</span>
+    <h3 class="card-name">EXPERIMENT</h3>
+    <p class="card-price">Free to play</p>
+  </div>
+</a><button type="button" class="wl-btn" data-a="5841890" aria-pressed="false" title="Add to wishlist" aria-label="Add EXPERIMENT to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.5C.5 8 2.2 4.5 5.8 4.5c2.3 0 4 1.4 5 3 .4.7 1 1.1 1.2 1.1s.8-.4 1.2-1.1c1-1.6 2.7-3 5-3C21.8 4.5 23.5 8 22 11.5 19.5 16.1 12 21 12 21Z" fill="currentColor"/></svg></button></div>
+<div class="wcard" data-a="5839820"><a class="game-card" href="game/car-repair-simulator-prologue-early-days.html" data-name="car repair simulator: prologue - early days">
+  <div class="thumb"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5839820/8e82516476865398eb27bface14537966d4c7359/header.jpg?t=1797597995" alt="Car Repair Simulator: Prologue - Early Days" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  <div class="card-body">
+    <span class="sale-badge">FREE</span>
+    <h3 class="card-name">Car Repair Simulator: Prologue - Early Days</h3>
+    <p class="card-price">Free to play</p>
+  </div>
+</a><button type="button" class="wl-btn" data-a="5839820" aria-pressed="false" title="Add to wishlist" aria-label="Add Car Repair Simulator: Prologue - Early Days to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.5C.5 8 2.2 4.5 5.8 4.5c2.3 0 4 1.4 5 3 .4.7 1 1.1 1.2 1.1s.8-.4 1.2-1.1c1-1.6 2.7-3 5-3C21.8 4.5 23.5 8 22 11.5 19.5 16.1 12 21 12 21Z" fill="currentColor"/></svg></button></div>
+<div class="wcard" data-a="5838910"><a class="game-card" href="game/competitive-birds.html" data-name="competitive birds">
+  <div class="thumb"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5838910/df56a8e77ed859aed6c5d91b8d29183359d066df/header.jpg?t=1797446164" alt="Competitive Birds" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  <div class="card-body">
+    <span class="sale-badge">FREE</span>
+    <h3 class="card-name">Competitive Birds</h3>
+    <p class="card-price">Free to play</p>
+  </div>
+</a><button type="button" class="wl-btn" data-a="5838910" aria-pressed="false" title="Add to wishlist" aria-label="Add Competitive Birds to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.5C.5 8 2.2 4.5 5.8 4.5c2.3 0 4 1.4 5 3 .4.7 1 1.1 1.2 1.1s.8-.4 1.2-1.1c1-1.6 2.7-3 5-3C21.8 4.5 23.5 8 22 11.5 19.5 16.1 12 21 12 21Z" fill="currentColor"/></svg></button></div>
+<div class="wcard" data-a="5838720"><a class="game-card" href="game/.html" data-name="シュクルと宿命の鏡餅">
+  <div class="thumb"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5838720/82baf94bebf0fc278af2b7d918c6b730c0973f00/header.jpg?t=1797490011" alt="シュクルと宿命の鏡餅" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  <div class="card-body">
+    <span class="sale-badge">FREE</span>
+    <h3 class="card-name">シュクルと宿命の鏡餅</h3>
+    <p class="card-price">Free to play</p>
+  </div>
+</a><button type="button" class="wl-btn" data-a="5838720" aria-pressed="false" title="Add to wishlist" aria-label="Add シュクルと宿命の鏡餅 to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.5C.5 8 2.2 4.5 5.8 4.5c2.3 0 4 1.4 5 3 .4.7 1 1.1 1.2 1.1s.8-.4 1.2-1.1c1-1.6 2.7-3 5-3C21.8 4.5 23.5 8 22 11.5 19.5 16.1 12 21 12 21Z" fill="currentColor"/></svg></button></div>
+<div class="wcard" data-a="5835230"><a class="game-card" href="game/boop-squad.html" data-name="boop squad">
+  <div class="thumb"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5835230/10d27e17d8bd6233cdbf386dee6ee31f0ef90fb5/header.jpg?t=1797618848" alt="Boop Squad" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  <div class="card-body">
+    <span class="sale-badge">FREE</span>
+    <h3 class="card-name">Boop Squad</h3>
+    <p class="card-price">Free to play</p>
+  </div>
+</a><button type="button" class="wl-btn" data-a="5835230" aria-pressed="false" title="Add to wishlist" aria-label="Add Boop Squad to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.5C.5 8 2.2 4.5 5.8 4.5c2.3 0 4 1.4 5 3 .4.7 1 1.1 1.2 1.1s.8-.4 1.2-1.1c1-1.6 2.7-3 5-3C21.8 4.5 23.5 8 22 11.5 19.5 16.1 12 21 12 21Z" fill="currentColor"/></svg></button></div>
+<div class="wcard" data-a="5833100"><a class="game-card" href="game/money-making-milkers.html" data-name="money making milkers">
+  <div class="thumb"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5833100/ce3d40fdfcf0f99d6565077bd703ab2e0104406d/header.jpg?t=1797194672" alt="Money Making Milkers" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  <div class="card-body">
+    <span class="sale-badge">FREE</span>
+    <h3 class="card-name">Money Making Milkers</h3>
+    <p class="card-price">Free to play</p>
+  </div>
+</a><button type="button" class="wl-btn" data-a="5833100" aria-pressed="false" title="Add to wishlist" aria-label="Add Money Making Milkers to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.5C.5 8 2.2 4.5 5.8 4.5c2.3 0 4 1.4 5 3 .4.7 1 1.1 1.2 1.1s.8-.4 1.2-1.1c1-1.6 2.7-3 5-3C21.8 4.5 23.5 8 22 11.5 19.5 16.1 12 21 12 21Z" fill="currentColor"/></svg></button></div>
+<div class="wcard" data-a="5831080"><a class="game-card" href="game/clueless-royale.html" data-name="clueless royale">
+  <div class="thumb"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5831080/939036e0906a2ad7830454821f5a23195db52a3e/header.jpg?t=1797531870" alt="Clueless Royale" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  <div class="card-body">
+    <span class="sale-badge">FREE</span>
+    <h3 class="card-name">Clueless Royale</h3>
+    <p class="card-price">Free to play</p>
+  </div>
+</a><button type="button" class="wl-btn" data-a="5831080" aria-pressed="false" title="Add to wishlist" aria-label="Add Clueless Royale to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.5C.5 8 2.2 4.5 5.8 4.5c2.3 0 4 1.4 5 3 .4.7 1 1.1 1.2 1.1s.8-.4 1.2-1.1c1-1.6 2.7-3 5-3C21.8 4.5 23.5 8 22 11.5 19.5 16.1 12 21 12 21Z" fill="currentColor"/></svg></button></div>
+<div class="wcard" data-a="5829040"><a class="game-card" href="game/noent-network-card-game.html" data-name="noent! network card game">
+  <div class="thumb"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5829040/025e9b43613187b0b96031e4fd78eae6642a8113/header.jpg?t=1797620094" alt="NoENT! Network Card Game" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  <div class="card-body">
+    <span class="sale-badge">FREE</span>
+    <h3 class="card-name">NoENT! Network Card Game</h3>
+    <p class="card-price">Free to play</p>
+  </div>
+</a><button type="button" class="wl-btn" data-a="5829040" aria-pressed="false" title="Add to wishlist" aria-label="Add NoENT! Network Card Game to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.5C.5 8 2.2 4.5 5.8 4.5c2.3 0 4 1.4 5 3 .4.7 1 1.1 1.2 1.1s.8-.4 1.2-1.1c1-1.6 2.7-3 5-3C21.8 4.5 23.5 8 22 11.5 19.5 16.1 12 21 12 21Z" fill="currentColor"/></svg></button></div>
+<div class="wcard" data-a="5827660"><a class="game-card" href="game/dumpster-raccoon-a-desktop-pet.html" data-name="dumpster raccoon: a desktop pet">
+  <div class="thumb"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5827660/86d8ae09ef14313bb5148bcd2bd5c0491e9233d6/header.jpg?t=1797521299" alt="Dumpster Raccoon: A Desktop Pet" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  <div class="card-body">
+    <span class="sale-badge">FREE</span>
+    <h3 class="card-name">Dumpster Raccoon: A Desktop Pet</h3>
+    <p class="card-price">Free to play</p>
+  </div>
+</a><button type="button" class="wl-btn" data-a="5827660" aria-pressed="false" title="Add to wishlist" aria-label="Add Dumpster Raccoon: A Desktop Pet to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.5C.5 8 2.2 4.5 5.8 4.5c2.3 0 4 1.4 5 3 .4.7 1 1.1 1.2 1.1s.8-.4 1.2-1.1c1-1.6 2.7-3 5-3C21.8 4.5 23.5 8 22 11.5 19.5 16.1 12 21 12 21Z" fill="currentColor"/></svg></button></div></div>
+</section>
+<footer class="footer">
+  <p data-i18n="footer.tagline">CanIPlay — game compatibility checker. Hardware data: PassMark. Game data: Steam.</p>
+  <p class="foot-src"><span data-i18n="footer.srclabel">Data sources:</span> <a href="https://www.passmark.com/" target="_blank" rel="noopener">PassMark</a> · <a href="https://store.steampowered.com/" target="_blank" rel="noopener">Steam</a></p>
+  <p><a href="index.html" data-i18n="crumb.home">Home</a> · <a href="deals.html" data-i18n="footer.deals">Deals &amp; Free Games</a></p>
+  <div class="footer-top"><h3>Top Games</h3><ul><li><a href="game/1741550.html">来自女巫森林的法师</a></li><li><a href="game/2494400.html">一克帝国迷你版</a></li><li><a href="game/cyberphobia-prologue.html">Cyberphobia: Prologue</a></li><li><a href="game/fox-shooter.html">Fox Shooter</a></li><li><a href="game/corporate-board.html">Corporate Board</a></li><li><a href="game/movavi-video-suite-2026.html">Movavi Video Suite 2026</a></li><li><a href="game/movavi-video-suite-2025-steam-edition.html">Movavi Video Suite 2025  Steam Edition</a></li><li><a href="game/appgamekit-studio.html">AppGameKit Studio</a></li><li><a href="game/waste-it.html">Waste It</a></li><li><a href="game/clickteam-fusion-2-5.html">Clickteam Fusion 2.5</a></li></ul></div>
+</footer>
+<script src="assets/app.js?v=1797714103"></script>
+<script src="assets/i18n.js?v=1797714103"></script>
+</body>
+</html>
